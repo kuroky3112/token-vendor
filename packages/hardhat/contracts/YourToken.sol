@@ -7,6 +7,7 @@ import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
 
 contract YourToken is ERC20 {
     constructor() ERC20("Gold", "GLD") {
-        //_mint( ~~~YOUR FRONTEND ADDRESS HERE~~~~ , 1000 * 10 ** 18);
+        // Mint 1000 tokens (with 18 decimals) to the deployer (msg.sender)
+        _mint(msg.sender, 1000 * 10 ** 18);
     }
 }
